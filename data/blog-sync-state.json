@@ -44,9 +44,9 @@
     },
     "introducing-ansible-plug-ins-red-hat-developer-hub": {
       "source_url": "https://www.redhat.com/en/blog/introducing-ansible-plug-ins-red-hat-developer-hub",
-      "updated": "2025-11-24",
-      "content_hash": "2c97e1e12f2f331aae6e46e00d9d77bb2f72f9cc97e08ae1a16cb8f8e05542d6",
-      "synced_at": "2026-09-03T19:20:35Z"
+      "updated": "2026-10-08",
+      "content_hash": "c2412a5cbd164164524308f19a9ddb9906b361b291a301b9d2e567c2b74d47e1",
+      "synced_at": "2026-12-02T12:49:23Z"
     },
     "unlocking-efficiency-harnessing-the-capabilities-of-ansible-builder-3.0": {
       "source_url": "https://www.redhat.com/en/blog/unlocking-efficiency-harnessing-the-capabilities-of-ansible-builder-3.0",
@@ -236,9 +236,9 @@
     },
     "empower-everyone-automate-ansibles-self-service-automation-portal": {
       "source_url": "https://www.redhat.com/en/blog/empower-everyone-automate-ansibles-self-service-automation-portal",
-      "updated": "2025-11-25",
-      "content_hash": "2e693e3a0fa6140dd959609334c002ae55e2a34e354ef1d259c153b206de58ef",
-      "synced_at": "2026-09-03T19:21:24Z"
+      "updated": "2026-10-20",
+      "content_hash": "58ce51cbebf607c3c17267f3180226344774e12144c78d23f14d0c1215c42ae8",
+      "synced_at": "2026-12-02T12:49:23Z"
     },
     "red-hat-ansible-automation-platform-now-available-on-google-cloud-marketplace": {
       "source_url": "https://www.redhat.com/en/blog/red-hat-ansible-automation-platform-now-available-on-google-cloud-marketplace",
@@ -260,9 +260,9 @@
     },
     "installation-and-upgrade-guide-ansible-automation-platform-26": {
       "source_url": "https://www.redhat.com/en/blog/installation-and-upgrade-guide-ansible-automation-platform-26",
-      "updated": "2025-11-25",
-      "content_hash": "b89298bdf8471640af3d2f5f46db7cbfc1df11022b37ea3b69eacd52ab94f3d0",
-      "synced_at": "2026-09-03T19:21:30Z"
+      "updated": "2026-10-20",
+      "content_hash": "18da369084bb7ece8aeb419e242c11d3865b5a31ffc470947c55c57e33a76359",
+      "synced_at": "2026-12-02T12:49:23Z"
     },
     "5-ways-augment-security-risk-management-ai-era": {
       "source_url": "https://www.redhat.com/en/blog/5-ways-augment-security-risk-management-ai-era",

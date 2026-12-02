@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T12:49:30Z",
+  "updated_at": "2026-12-02T12:49:23Z",
   "posts": [
     {
       "slug": "moving-lightwell-patches-production-orchestrating-release-lifecycle",
@@ -146,9 +146,9 @@
     {
       "slug": "empower-everyone-automate-ansibles-self-service-automation-portal",
       "title": "How Ansible's new self-service automation portal empowers everyone to automate",
-      "description": "Discover how the new self-service automation portal in Ansible Automation Platform 2.6 simplifies automation for all users, enabling the core team to build value and empowering SMEs to apply it in their daily tasks. Increase consistency, control over automation, and autonomy for teams across the organization.",
+      "description": "Empower SMEs with Ansible Automation Platform's self-service portal for simplified automation.",
       "published": "2025-10-16",
-      "updated": "2025-11-25",
+      "updated": "2026-10-20",
       "authors": [
         {
           "slug": "hicham-mourad",
@@ -156,7 +156,7 @@
         }
       ],
       "topics": [
-        "Automation and management"
+        "Automation"
       ],
       "read_time_minutes": 2,
       "source": "redhat",
@@ -166,9 +166,9 @@
     {
       "slug": "installation-and-upgrade-guide-ansible-automation-platform-26",
       "title": "What to know before you install or upgrade to Red Hat Ansible Automation Platform 2.6",
-      "description": "Learn about the supported installation methods for Ansible Automation Platform 2.6, including containerized and RPM installations on Red Hat Enterprise Linux and OpenShift Operator installations. Understand the difference between upgrades and migrations, and get guidance on upgrade planning, deployment type migrations, and underlying Red Hat Enterprise Linux version and database migrations.",
+      "description": "Upgrade Ansible Automation Platform 2.6: Learn how to install and upgrade on Red Hat Enterprise Linux, OpenShift, and more",
       "published": "2025-10-13",
-      "updated": "2025-11-25",
+      "updated": "2026-10-20",
       "authors": [
         {
           "slug": "leonardo-gallego",
@@ -176,7 +176,7 @@
         }
       ],
       "topics": [
-        "Automation and management"
+        "Automation"
       ],
       "read_time_minutes": 4,
       "source": "redhat",
@@ -451,7 +451,7 @@
       "title": "Introducing Ansible plug-ins for Red Hat Developer Hub",
       "description": "Discover Ansible plug-ins for Red Hat Developer Hub, a branded internal developer portal, purpose-built for automation content creation.",
       "published": "2024-07-24",
-      "updated": "2025-11-24",
+      "updated": "2026-10-08",
       "authors": [
         {
           "slug": "anshul-behl",
@@ -459,8 +459,8 @@
         }
       ],
       "topics": [
-        "Application development and delivery",
-        "Automation and management"
+        "Automation",
+        "Developer productivity"
       ],
       "read_time_minutes": 3,
       "source": "redhat",
