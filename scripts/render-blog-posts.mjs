@@ -380,6 +380,11 @@ function pageShell({ title, description, canonical, bodyHtml, attributionHtml, m
   <meta property="og:description" content="${metaDescription}">
   <meta property="og:type" content="article">
   <meta property="og:url" content="${escapeHtml(canonical)}">
+  <meta property="og:image" content="https://ansible-tmm.github.io/assets/social/og-image-v1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://ansible-tmm.github.io/assets/social/og-image-v1.jpg">
 ${FAVICON_LINKS}
   <link rel="stylesheet" href="../../css/styles.css">
 </head>
