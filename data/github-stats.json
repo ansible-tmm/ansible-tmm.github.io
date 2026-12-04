@@ -1,27 +1,27 @@
 {
   "org": "ansible-tmm",
-  "updated_at": "2026-12-03T12:04:28Z",
-  "repositories": 76,
-  "stars": 97,
+  "updated_at": "2026-12-04T12:03:31Z",
+  "repositories": 77,
+  "stars": 100,
   "forks": 153,
-  "commits": 16364,
-  "pull_requests": 354,
-  "merged_pull_requests": 299,
+  "commits": 16440,
+  "pull_requests": 357,
+  "merged_pull_requests": 303,
   "recent_repos": [
     {
       "name": "aap_cve_report",
       "url": "https://github.com/ansible-tmm/aap_cve_report",
-      "pushed_at": "2026-12-03T11:16:37Z"
+      "pushed_at": "2026-12-04T11:16:21Z"
     },
     {
-      "name": "aiops-summitlab",
-      "url": "https://github.com/ansible-tmm/aiops-summitlab",
-      "pushed_at": "2026-12-03T10:01:40Z"
+      "name": "pqc.ansible",
+      "url": "https://github.com/ansible-tmm/pqc.ansible",
+      "pushed_at": "2026-12-03T22:02:23Z"
     },
     {
-      "name": "solution-guides",
-      "url": "https://github.com/ansible-tmm/solution-guides",
-      "pushed_at": "2026-12-02T20:49:53Z"
+      "name": "aap-orchestrator-demos",
+      "url": "https://github.com/ansible-tmm/aap-orchestrator-demos",
+      "pushed_at": "2026-12-03T20:04:04Z"
     }
   ]
 }
