@@ -1,27 +1,27 @@
 {
   "org": "ansible-tmm",
-  "updated_at": "2026-12-08T12:03:29Z",
+  "updated_at": "2026-12-09T12:03:41Z",
   "repositories": 77,
-  "stars": 100,
+  "stars": 101,
   "forks": 156,
-  "commits": 16598,
-  "pull_requests": 368,
-  "merged_pull_requests": 317,
+  "commits": 16638,
+  "pull_requests": 371,
+  "merged_pull_requests": 320,
   "recent_repos": [
-    {
-      "name": "pqc.ansible",
-      "url": "https://github.com/ansible-tmm/pqc.ansible",
-      "pushed_at": "2026-12-08T11:30:05Z"
-    },
     {
       "name": "aap_cve_report",
       "url": "https://github.com/ansible-tmm/aap_cve_report",
-      "pushed_at": "2026-12-08T11:16:50Z"
+      "pushed_at": "2026-12-09T11:17:08Z"
+    },
+    {
+      "name": "pqc.ansible",
+      "url": "https://github.com/ansible-tmm/pqc.ansible",
+      "pushed_at": "2026-12-09T09:15:58Z"
     },
     {
       "name": "solution-guides",
       "url": "https://github.com/ansible-tmm/solution-guides",
-      "pushed_at": "2026-12-07T20:45:17Z"
+      "pushed_at": "2026-12-08T16:43:28Z"
     }
   ]
 }
