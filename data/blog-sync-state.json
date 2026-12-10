@@ -284,9 +284,9 @@
     },
     "event-driven-ansible-simplified-event-routing-event-streams": {
       "source_url": "https://www.redhat.com/en/blog/event-driven-ansible-simplified-event-routing-event-streams",
-      "updated": "2026-10-20",
-      "content_hash": "f9c3284a145d2c83e7a028b0729830ed4f3ca470ec8330b74180409bfecd7c4a",
-      "synced_at": "2026-10-22T12:51:45Z"
+      "updated": "2026-12-09",
+      "content_hash": "e1ce6994b0439a90a76c3f1ea3b10a3b0ad449b6967fee43f18d71d54029aab9",
+      "synced_at": "2026-12-10T12:47:04Z"
     },
     "easy-automation-microsoft-windows-server-and-azure-ansible-automation-platform": {
       "source_url": "https://www.redhat.com/en/blog/easy-automation-microsoft-windows-server-and-azure-ansible-automation-platform",
@@ -431,6 +431,12 @@
       "updated": "2026-11-03",
       "content_hash": "b4e5fec921f0595ff4646fe88720ffeaa0373847a864eae43a4e434dad1c4c56",
       "synced_at": "2026-11-14T12:35:42Z"
+    },
+    "automate-pqc-discovery-remediation-ansible": {
+      "source_url": "https://www.redhat.com/en/blog/automate-pqc-discovery-remediation-ansible",
+      "updated": "2026-12-09",
+      "content_hash": "ab77739703c7ff8db1d8ad907b73db15baa5bdac6b7f5da4a5fc6439c2c2d6eb",
+      "synced_at": "2026-12-10T12:47:03Z"
     }
   }
 }

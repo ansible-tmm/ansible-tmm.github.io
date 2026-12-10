@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-09T12:44:35Z",
+  "updated_at": "2026-12-10T12:47:04Z",
   "posts": [
+    {
+      "slug": "automate-pqc-discovery-remediation-ansible",
+      "title": "Automating post-quantum cryptography discovery with scoped remediation",
+      "description": "Learn how Ansible Automation Platform helps IT Ops and SecOps teams discover post-quantum cryptography (PQC) risks, apply scoped remediation, and verify cryptographic posture.",
+      "published": "2026-12-08",
+      "updated": "2026-12-09",
+      "authors": [
+        {
+          "slug": "nuno-martins",
+          "name": "Nuno Martins"
+        }
+      ],
+      "topics": [
+        "Automation",
+        "Security"
+      ],
+      "read_time_minutes": 7,
+      "source": "redhat",
+      "source_url": "https://www.redhat.com/en/blog/automate-pqc-discovery-remediation-ansible",
+      "url": "/blog/automate-pqc-discovery-remediation-ansible/"
+    },
     {
       "slug": "moving-lightwell-patches-production-orchestrating-release-lifecycle",
       "title": "Moving Lightwell patches into production by orchestrating the release lifecycle",
@@ -128,7 +149,7 @@
       "title": "Event-Driven Ansible: Simplified event routing with Event Streams",
       "description": "Implement enterprise-wide automation with Event-Driven Ansible (EDA) for faster response to infrastructure events.",
       "published": "2026-01-13",
-      "updated": "2026-10-20",
+      "updated": "2026-12-09",
       "authors": [
         {
           "slug": "nuno-martins",
