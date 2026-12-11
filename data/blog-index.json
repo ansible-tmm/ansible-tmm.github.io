@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-10T12:47:04Z",
+  "updated_at": "2026-12-11T12:45:33Z",
   "posts": [
     {
       "slug": "automate-pqc-discovery-remediation-ansible",
       "title": "Automating post-quantum cryptography discovery with scoped remediation",
       "description": "Learn how Ansible Automation Platform helps IT Ops and SecOps teams discover post-quantum cryptography (PQC) risks, apply scoped remediation, and verify cryptographic posture.",
       "published": "2026-12-08",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "authors": [
         {
           "slug": "nuno-martins",
@@ -149,7 +149,7 @@
       "title": "Event-Driven Ansible: Simplified event routing with Event Streams",
       "description": "Implement enterprise-wide automation with Event-Driven Ansible (EDA) for faster response to infrastructure events.",
       "published": "2026-01-13",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "authors": [
         {
           "slug": "nuno-martins",

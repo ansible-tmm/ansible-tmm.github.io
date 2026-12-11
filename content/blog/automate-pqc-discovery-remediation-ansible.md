@@ -5,7 +5,7 @@ authors:
 - slug: nuno-martins
   name: Nuno Martins
 published: '2026-12-08'
-updated: '2026-12-09'
+updated: '2026-12-10'
 source: redhat
 source_url: https://www.redhat.com/en/blog/automate-pqc-discovery-remediation-ansible
 description: Learn how Ansible Automation Platform helps IT Ops and SecOps teams discover
@@ -15,7 +15,7 @@ topics:
 - Automation
 - Security
 read_time_minutes: 7
-synced_at: '2026-12-10T12:47:03Z'
+synced_at: '2026-12-11T12:45:31Z'
 ---
 
 <!-- blog-enrichment:start -->
@@ -101,7 +101,7 @@ The hard part is finding every place where legacy cryptography resides: certific
 
 **Compliance reporting:** The collection helps normalize findings into standardized formats for simplified reporting.
 
-**Automated remediation:** The collection includes targeted playbooks for three controls. For SSH, it prepends the post-quantum key-exchange algorithms that OpenSSH advertises to the current list. For nginx, it enables the ML-KEM hybrid group that OpenSSL advertises on that host and sets the protocol to TLS 1.3, so TLS 1.2 clients need a separate connectivity test. For the system-wide crypto-policy, it appends the first installed module in the order PQC, PQ, and TEST-PQ, and it does so only when [Federal Information Processing Standards (FIPS)](https://csrc.nist.gov/glossary/term/federal_information_processing_standard)mode is off and the active policy does not already enable post-quantum algorithms. Applying that policy restarts sshd. sshd -t and nginx -t run after the new file is written and before the service restart. A failed test removes the file.
+**Automated remediation:** The collection includes targeted playbooks for three controls. For SSH, it prepends the post-quantum key-exchange algorithms that OpenSSH advertises to the current list. For nginx, it enables the ML-KEM hybrid group that OpenSSL advertises on that host and sets the protocol to TLS 1.3, so TLS 1.2 clients need a separate connectivity test. For the system-wide crypto-policy, it appends the first installed module in the order PQC, PQ, and TEST-PQ, and it does so only when Federal Information Processing Standards (FIPS) mode is off and the active policy does not already enable post-quantum algorithms. Applying that policy restarts sshd. sshd -t and nginx -t run after the new file is written and before the service restart. A failed test removes the file.
 
 Discovery is scoped by the configured certificate paths, TLS probe ports, and inventory. Windows support is read-only discovery over WinRM. The remediation workflow described here is the RHEL SSH, nginx, and crypto-policy path on hosts the collection classifies as PQC-native (RHEL 10.1 and later) or transitional (RHEL 10.0 and RHEL 9.7 and later).
 
@@ -127,7 +127,11 @@ SecOps and CISOs define the desired PQC posture. They should:
 - Review the cryptographic inventory and determine which findings require remediation, an exception, or further human investigation.
 - Maintain an auditable record of policy decisions and accepted risk.
 
-Note that in the upstream PQC collection, optional Open Policy Agent (OPA) policies add organization-specific compliance profiles and pass/fail criteria to the discovery results. This is important because cryptographic assets do not always map cleanly to the pass/fail controls used by traditional compliance frameworks.
+The same scan can be judged against more than one framework. The NIST, Bundesamt für Sicherheit in der Informationstechnik (BSI), European Union (EU), Commercial National Security Algorithm (CNSA), and Payment Card Industry (PCI) profiles are files in the upstream collection. This compares the cryptographic bill of materials with one profile and returns “allow”, “deprecated”, “deny”, or “not\_applicable”. A NIST IR 8547 result can allow an algorithm that CNSA 2.0 denies, and a PCI profile applies only to the inventory groups it names.
+
+Open Policy Agent (OPA) is optional and can be used for a different step. We can judge a CycloneDX Bill of Material (BOM) with the collection’s Rego (a policy-as-code language used primarily with OPA to enforce security rules, access control, and compliance checks) example. An organization can supply its own Rego for that CBOM check, which is separate from the framework profiles.
+
+These checks exist because a certificate, a key exchange, or a crypto-policy does not line up one-for-one with the pass/fail controls in a traditional compliance framework.
 
 ITOps turns the PQC posture into safe operational change. They should:
 

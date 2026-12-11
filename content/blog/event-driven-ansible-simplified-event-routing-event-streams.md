@@ -5,7 +5,7 @@ authors:
 - slug: nuno-martins
   name: Nuno Martins
 published: '2026-01-13'
-updated: '2026-12-09'
+updated: '2026-12-10'
 source: redhat
 source_url: https://www.redhat.com/en/blog/event-driven-ansible-simplified-event-routing-event-streams
 description: Implement enterprise-wide automation with Event-Driven Ansible (EDA)
@@ -13,7 +13,7 @@ description: Implement enterprise-wide automation with Event-Driven Ansible (EDA
 topics:
 - Automation
 read_time_minutes: 7
-synced_at: '2026-12-10T12:47:04Z'
+synced_at: '2026-12-11T12:45:33Z'
 ---
 
 <!-- blog-enrichment:start -->
@@ -158,7 +158,7 @@ Enhanced event-driven automation capabilities have been added to Ansible Automat
 
 I have provided additional learning and how-to information throughout this blog, but there is an additional on demand webinar that I strongly recommend you watch. This webinar covers these features and includes a demo by yours truly.  We also had a customer guest on this webinar. He is an early adopter of Event-Driven automation with Ansible Automation Platform and talked about his very advanced fact gathering and smoke-test response for issues. You can also further your learning journey on the [Event-Driven Ansible web page](http://redhat.com/event-driven-ansible) that contains a series of resources.
 
- [Watch the webinar](https://www.redhat.com/en/events/webinar/whats-new-ansible-automation-platforms-event-driven-ansible)
+ Watch the webinar
 
 ---
 
